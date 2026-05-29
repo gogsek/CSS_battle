@@ -215,4 +215,153 @@ input::placeholder {
         width: 250px;
 
     }
+
+    .step-number {
+        font-size: 35px;
+    }
+
+    .step-title {
+        font-size: 20px;
+    }
+
+    .step-text {
+        padding-right: 50px;
+    }
+}
+
+@media (max-width: 900px) {
+    .logo-image {
+        width: 30%;
+        height: auto;
+    }
+
+    .hero-title {
+        font-size: 60px;
+    }
+
+    .hero-text {
+        font-size: 15px;
+    }
+
+    .hero-input {
+        width: 200px;
+        height: 30px;
+    }
+
+    input::placeholder {
+        text-indent: 20px;
+        font-size: 12px;
+    }
+
+    .hero-submit {
+        height: 32px;
+        width: 100px;
+        font-size: 14px;
+    }
+
+    .hero-credit {
+        font-size: 15px;
+    }
+
+    .step-button {
+        padding-right: 5px;
+        padding-left: 12px;
+        padding-top: 4px;
+        font-size: 40px;
+    }
+
+    .step-card-orange {
+        padding-left: 20px;
+    }
+
+    .step-card-red {
+        padding-left: 20px;
+    }
+
+    .step-card-dark {
+        padding-left: 20px;
+    }
+
+    .step-card-gray {
+        padding-left: 20px;
+    }
+}
+
+@media (max-width: 750px) {
+    .step-text {
+        padding-right: 30px;
+    }
+
+    .logo-image {
+        width: 40%;
+        height: auto;
+    }
+
+    .hero-content {
+        top: 3%;
+    }
+
+    .hero-text {
+        margin-top: -20px;
+        margin-bottom: -20px;
+    }
+
+    .hero-form {
+        margin-bottom: -20px;
+    }
+}
+
+@media (max-width: 600px) {
+    .logo-image {
+        width: 60%;
+        height: auto;
+    }
+
+    .hero-content {
+        top: 5%;
+    }
+
+    .hero-title {
+        font-size: 50px;
+    }
+
+    .step-card-orange {
+        padding-left: 10px;
+    }
+
+    .step-card-red {
+        padding-left: 10px;
+    }
+
+    .step-card-dark {
+        padding-left: 10px;
+    }
+
+    .step-card-gray {
+        padding-left: 10px;
+    }
+
+    .step-title {
+        font-size: 15px;
+    }
+
+    .step-text {
+        font-size: 12px;
+    }
+}
+
+@media (max-width: 550px) {
+    .logo-image {
+        width: 65%;
+        height: auto;
+    }
+
+    .hero-text {
+        margin-top: -30px;
+        margin-bottom: -30px;
+    }
+
+    .hero-form {
+        margin-bottom: -30px;
+    }
 }

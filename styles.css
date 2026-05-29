@@ -190,7 +190,7 @@ input::placeholder {
 
 @media (max-width: 1440px) {
     .hero-content {
-        top:5%;
+        top: 5%;
     }
 
     .hero-credit {
@@ -199,9 +199,6 @@ input::placeholder {
 }
 
 @media (max-width: 1024px) {
-    .hero-content {
-        top: 5%;
-    }
 
     .hero-title {
         font-size: 80px;
